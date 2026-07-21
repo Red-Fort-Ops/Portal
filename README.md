@@ -60,10 +60,6 @@ Since this is an internal enterprise application distributed outside the Google 
 * Tap on **More details** (or **More info**).
 * Tap on **Install anyway** (or **Anyway**) to proceed with the setup.
 
-
-4. **Launch the Mobile Companion:**
-Open the app from your app drawer. *Note: As a lightweight companion client interfacing with the backend web infrastructure, its version lifecycle operates independently from the desktop environment.*
-
 ---
 
 ## ⚙️ How to Use the Workspace
